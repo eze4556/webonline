@@ -24,3 +24,26 @@
 .project:hover .real-preview:after,.project:hover .project-visit{opacity:1}
 .project:hover .project-visit{transform:translateY(0)}
 .whatsapp{background:#20c864;padding:9px 18px 9px 9px;transition:.2s}.whatsapp:hover{transform:translateY(-3px);background:#18b957}.whatsapp span{background:#16ad51}.whatsapp span img{width:19px;height:19px;display:block}.whatsapp i{font-size:14px;letter-spacing:.1px}
+
+/* Hero: la experiencia móvil como protagonista */
+@media(min-width:901px){
+  .hero{align-items:start;padding-top:70px;min-height:650px}
+  .hero-visual{height:440px;margin-top:0;align-self:start;background:radial-gradient(circle at 62% 48%,#d9f3ed 0,transparent 63%)}
+  .browser-card{width:440px;height:300px;opacity:.58;filter:saturate(.65);transform:translate(-20px,48px) rotate(-1deg);box-shadow:0 22px 55px #0d40521c}
+  .mock-content{height:232px}
+  .orbit{opacity:.35}
+  .orbit-one{width:400px;height:400px}
+  .orbit-two{width:315px;height:315px}
+  .phone-card{width:148px;height:286px;right:10px;bottom:35px;border-width:6px;box-shadow:0 25px 55px #07344f59;transform:scale(1.05);background:#fff}
+  .phone-card .phone-art{height:90px;background:linear-gradient(145deg,#dff8f0,#bce87a)}
+  .phone-card>span{background:#07314a;padding:9px}
+  .floating-badge{opacity:.92}
+  .badge-mobile{right:-8px;top:-10px;opacity:1;padding:15px 18px;border:2px solid #a9ebe3;box-shadow:0 18px 40px #009e9140;transform:scale(1.08)}
+  .badge-mobile>b{width:32px;height:32px;background:var(--teal);font-size:15px}
+  .badge-mobile span{font-size:12px;font-weight:800;color:var(--navy)}
+  .badge-mobile small{font-size:9px;font-weight:600;color:#39727a}
+  .badge-domain{left:14px;bottom:10px;opacity:1;padding:14px 17px;border:2px solid #c9eaa7;box-shadow:0 16px 35px #5d9e2435;transform:scale(1.04)}
+  .badge-domain>b{width:30px;height:30px}
+  .badge-domain span{font-size:12px;font-weight:800;color:var(--navy)}
+  .badge-domain small{font-size:9px;font-weight:600}
+}
