@@ -1,18 +1,18 @@
 const whatsapp = "https://wa.me/5493416171435?text=Hola%20Gesti%C3%B3n%20Pro%2C%20quiero%20consultar%20por%20una%20p%C3%A1gina%20web";
 
 const projects = [
-  { name: "Magia Negra Vudú", type: "Servicios", url: "https://www.magianegravudu.online/", color: "purple" },
-  { name: "LM Productos", type: "Catálogo de productos", url: "https://www.lmproductos.online/", color: "blue" },
-  { name: "Grupo Vial del Plata", type: "Web corporativa", url: "https://www.grupovialdelplata.com/", color: "orange" },
-  { name: "Renta Drive", type: "Alquiler de vehículos", url: "https://www.rentadrive.online/", color: "cyan" },
-  { name: "Drive Up", type: "Servicios automotores", url: "https://www.driveup.site/", color: "navy" },
-  { name: "Hogar González", type: "Catálogo para el hogar", url: "https://v0-hogar-gonzalez.vercel.app/", color: "rose" },
-  { name: "Distribuidora Filcam", type: "Distribuidora", url: "https://www.distribuidorafilcam.com/", color: "green" },
-  { name: "Prode Libre", type: "Plataforma informativa", url: "https://prodelibreinfo.vercel.app/", color: "lime" },
-  { name: "Prode Libre App", type: "Aplicación web", url: "https://prode-libre-three.vercel.app/", color: "gold" },
-  { name: "T&T Soluciones", type: "Servicios profesionales", url: "https://www.tytsoluciones.com.ar/", color: "slate" },
-  { name: "Grupo Englot Seguros", type: "Seguros", url: "https://grupoenglotseguros.vercel.app/", color: "teal" },
-  { name: "Estilo Vale 4", type: "Tienda y catálogo", url: "https://www.estilovale4.com/", color: "pink" },
+  { name: "Magia Negra Vudú", type: "Servicios", url: "https://www.magianegravudu.online/", image: "/projects/magia-negra.png" },
+  { name: "LM Productos", type: "Catálogo de productos", url: "https://www.lmproductos.online/", image: "/projects/lm-productos.png" },
+  { name: "Grupo Vial del Plata", type: "Web corporativa", url: "https://www.grupovialdelplata.com/", image: "/projects/grupo-vial.png" },
+  { name: "Renta Drive", type: "Alquiler de vehículos", url: "https://www.rentadrive.online/", image: "/projects/renta-drive.png" },
+  { name: "Drive Up", type: "Servicios automotores", url: "https://www.driveup.site/", image: "/projects/drive-up.png" },
+  { name: "Hogar González", type: "Catálogo para el hogar", url: "https://v0-hogar-gonzalez.vercel.app/", image: "/projects/hogar-gonzalez.png" },
+  { name: "Distribuidora Filcam", type: "Distribuidora", url: "https://www.distribuidorafilcam.com/", image: "/projects/filcam.png" },
+  { name: "Prode Libre", type: "Plataforma informativa", url: "https://prodelibreinfo.vercel.app/", image: "/projects/prode-libre-info.png" },
+  { name: "Prode Libre App", type: "Aplicación web", url: "https://prode-libre-three.vercel.app/", image: "/projects/prode-libre-app.png" },
+  { name: "T&T Soluciones", type: "Servicios profesionales", url: "https://www.tytsoluciones.com.ar/", image: "/projects/tyt-soluciones.png" },
+  { name: "Grupo Englot Seguros", type: "Seguros", url: "https://grupoenglotseguros.vercel.app/", image: "/projects/englot-seguros.png" },
+  { name: "Estilo Vale 4", type: "Tienda y catálogo", url: "https://www.estilovale4.com/", image: "/projects/estilo-vale.png" },
 ];
 
 export default function Home() {
@@ -38,7 +38,7 @@ export default function Home() {
             <a className="button" href={whatsapp} target="_blank" rel="noreferrer">Quiero mi página <span>→</span></a>
             <a className="text-link" href="#trabajos">Ver trabajos <span>↓</span></a>
           </div>
-          <div className="hero-proof"><span className="avatars"><b>GP</b><b>✓</b><b>★</b></span><span><strong>+12 proyectos realizados</strong><small>Negocios que ya confiaron en nosotros</small></span></div>
+          <div className="hero-proof"><span className="big-proof">+50</span><span><strong>trabajos realizados</strong><small>Negocios que ya confiaron en nosotros</small></span></div>
         </div>
         <div className="hero-visual" aria-label="Ejemplo de sitio web responsive">
           <div className="orbit orbit-one" /><div className="orbit orbit-two" />
@@ -74,7 +74,7 @@ export default function Home() {
 
       <section className="section shell portfolio" id="trabajos">
         <div className="section-heading portfolio-heading"><div><span className="section-number">03 — NUESTROS TRABAJOS</span><h2>Proyectos que hablan<br /><em>por nosotros.</em></h2></div><p>Cada negocio es distinto. Por eso creamos sitios únicos, pensados para sus clientes.</p></div>
-        <div className="project-grid">{projects.map((project, index) => <a className="project" href={project.url} target="_blank" rel="noreferrer" key={project.name}><div className={`project-preview ${project.color}`}><span className="project-num">{String(index + 1).padStart(2, "0")}</span><div><small>PROYECTO WEB</small><strong>{project.name}</strong><i>Ver sitio ↗</i></div></div><h3>{project.name}<span>↗</span></h3><p>{project.type}</p></a>)}</div>
+        <div className="project-grid">{projects.map((project, index) => <a className="project" href={project.url} target="_blank" rel="noreferrer" key={project.name}><div className="project-preview real-preview"><img src={project.image} alt={`Captura de ${project.name}`} loading="lazy" /><span className="project-num">{String(index + 1).padStart(2, "0")}</span><span className="project-visit">Ver sitio ↗</span></div><h3>{project.name}<span>↗</span></h3><p>{project.type}</p></a>)}</div>
       </section>
 
       <section className="cta"><div className="shell cta-inner"><div><span className="section-number light">EMPECEMOS HOY</span><h2>Tu próximo cliente<br />te está buscando <em>online.</em></h2></div><div><p>Contanos sobre tu negocio y te asesoramos sin compromiso.</p><a className="button button-white" href={whatsapp} target="_blank" rel="noreferrer">Escribinos por WhatsApp <span>↗</span></a></div></div></section>
