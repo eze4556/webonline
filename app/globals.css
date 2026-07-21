@@ -11,9 +11,13 @@
 .project-preview.real-preview{height:225px;padding:0;display:block;background:#dfe8e6;border:1px solid var(--line);color:white}
 .project-preview.real-preview:before{display:none}
 .project-preview.real-preview:after{content:"";position:absolute;inset:0;width:auto;height:auto;background:linear-gradient(180deg,transparent 50%,#041b2da8);transform:none;right:auto;top:auto;opacity:0;transition:.25s}
-.real-preview img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:.45s}
+.real-preview .project-shot{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:.45s;filter:saturate(.8) brightness(.8)}
 .real-preview .project-num{right:14px;top:12px;z-index:2;font-size:12px;opacity:1;color:white;background:#08273dd9;padding:7px 8px;border-radius:3px}
+.project-logo{position:absolute;z-index:3;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:58%;height:82px;padding:10px 18px;display:flex;align-items:center;justify-content:center;background:#fffffff2;border:1px solid #ffffff;border-radius:6px;box-shadow:0 12px 30px #061f3038;transition:.3s}
+.project-logo img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.project-logo strong{font:800 18px/1.1 var(--font-display);color:var(--navy);text-align:center}
 .project-visit{position:absolute;left:18px;bottom:15px;z-index:3;color:white;font-size:11px;font-weight:800;opacity:0;transform:translateY(6px);transition:.25s}
-.project:hover .real-preview img{transform:scale(1.035)}
+.project:hover .real-preview .project-shot{transform:scale(1.035);filter:saturate(1) brightness(.72)}
+.project:hover .project-logo{transform:translate(-50%,-55%);box-shadow:0 16px 38px #061f3050}
 .project:hover .real-preview:after,.project:hover .project-visit{opacity:1}
 .project:hover .project-visit{transform:translateY(0)}
