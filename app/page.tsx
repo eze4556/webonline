@@ -26,7 +26,7 @@ export default function Home() {
         <nav aria-label="Navegación principal">
           <a href="#servicios">Servicios</a><a href="#proceso">Cómo funciona</a><a href="#trabajos">Trabajos</a>
         </nav>
-        <a className="button button-small" href={whatsapp} target="_blank" rel="noreferrer">Hablemos <span>↗</span></a>
+        <a className="button button-small nav-whatsapp" href={whatsapp} target="_blank" rel="noreferrer"><img src="/whatsapp.svg" alt="" /> WhatsApp</a>
       </header>
 
       <section className="hero shell" id="inicio">
@@ -81,7 +81,7 @@ export default function Home() {
 
       <footer className="footer shell"><a className="brand" href="#inicio"><img src="/logonuevo.png" alt="" /><span>Gestión Pro<small>Soluciones digitales</small></span></a><div><strong>Contacto</strong><a href={whatsapp} target="_blank" rel="noreferrer">+54 9 341 617-1435</a><a href="https://www.gestionpro.pro/" target="_blank" rel="noreferrer">www.gestionpro.pro</a></div><div><strong>Navegación</strong><a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a></div><p>© {new Date().getFullYear()} Gestión Pro.<br />Todos los derechos reservados.</p></footer>
 
-      <a className="whatsapp" href={whatsapp} target="_blank" rel="noreferrer" aria-label="Consultar por WhatsApp"><span>☎</span><i>¿Hablamos?</i></a>
+      <a className="whatsapp" href={whatsapp} target="_blank" rel="noreferrer" aria-label="Consultar por WhatsApp"><span><img src="/whatsapp.svg" alt="" /></span><i>WhatsApp</i></a>
     </main>
   );
 }

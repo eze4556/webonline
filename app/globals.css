@@ -6,6 +6,8 @@
 @media(max-width:600px){.shell{width:min(100% - 30px,1180px)}.nav{height:72px}.brand img{width:42px;height:42px}.brand span{font-size:16px}.button-small{font-size:0;gap:0}.button-small:before{content:"WhatsApp";font-size:12px}h1{font-size:47px;letter-spacing:-2.5px}.hero{padding-top:42px;padding-bottom:45px}.hero-copy>p{font-size:16px}.hero-actions{flex-direction:column;gap:22px}.hero-visual{height:350px;transform:scale(.82);margin-left:-12%;margin-right:-12%}.browser-card{width:390px;height:280px}.phone-card{right:-10px;bottom:5px}.floating-badge{display:none}.trust-row{height:65px}.section{padding-top:78px;padding-bottom:85px}.section-heading h2,.definitions h2,.cta h2{font-size:36px;letter-spacing:-1.5px}.service-grid{grid-template-columns:1fr}.service-card{padding:28px}.tag{right:20px;top:30px}.definitions{padding:80px 0}.definition-list article>div{grid-template-columns:50px 1fr;column-gap:14px}.definition-icon{width:44px;height:44px}.portfolio-heading{display:block}.portfolio-heading>p{margin-top:20px}.project-grid{grid-template-columns:1fr}.project-preview{height:220px}.cta{padding:70px 0}.cta h2{font-size:38px}.footer{grid-template-columns:1fr 1fr;gap:35px;padding-bottom:100px}.footer .brand,.footer>p{grid-column:1/-1}.whatsapp i{display:none}.whatsapp{padding:9px;right:15px;bottom:15px}.whatsapp span{width:35px;height:35px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
+.nav-whatsapp{background:#20b95b;gap:9px}.nav-whatsapp:hover{background:#159c4a}.nav-whatsapp img{width:18px;height:18px}
+
 /* Portfolio con capturas reales */
 .big-proof{font:800 35px/1 var(--font-display);letter-spacing:-2px;color:var(--teal);border-right:1px solid var(--line);padding-right:15px}
 .project-preview.real-preview{height:225px;padding:0;display:block;background:#dfe8e6;border:1px solid var(--line);color:white}
@@ -21,3 +23,4 @@
 .project:hover .project-logo{transform:translate(-50%,-55%);box-shadow:0 16px 38px #061f3050}
 .project:hover .real-preview:after,.project:hover .project-visit{opacity:1}
 .project:hover .project-visit{transform:translateY(0)}
+.whatsapp{background:#20c864;padding:9px 18px 9px 9px;transition:.2s}.whatsapp:hover{transform:translateY(-3px);background:#18b957}.whatsapp span{background:#16ad51}.whatsapp span img{width:19px;height:19px;display:block}.whatsapp i{font-size:14px;letter-spacing:.1px}
