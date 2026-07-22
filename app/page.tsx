@@ -1,3 +1,5 @@
+import WebConfigurator from "./WebConfigurator";
+
 const whatsapp = "https://wa.me/5493416171435?text=Hola%20Gesti%C3%B3n%20Pro%2C%20quiero%20consultar%20por%20una%20p%C3%A1gina%20web";
 
 const projects = [
@@ -24,7 +26,7 @@ export default function Home() {
           <span>Gestión Pro<small>Soluciones digitales</small></span>
         </a>
         <nav aria-label="Navegación principal">
-          <a href="#servicios">Servicios</a><a href="#proceso">Cómo funciona</a><a href="#trabajos">Trabajos</a>
+          <a href="#servicios">Servicios</a><a href="#crea-tu-web">Creá tu web</a><a href="#trabajos">Trabajos</a>
         </nav>
         <a className="button button-small nav-whatsapp" href={whatsapp} target="_blank" rel="noreferrer"><img src="/whatsapp.svg" alt="" /> WhatsApp</a>
       </header>
@@ -72,8 +74,13 @@ export default function Home() {
         </div>
       </div></section>
 
+      <section className="builder-section" id="crea-tu-web"><div className="shell">
+        <div className="section-heading builder-heading"><span className="section-number">03 — PROBÁ TU IDEA</span><h2>Creá una idea para<br /><em>tu próxima web.</em></h2><p>Elegí cómo te gustaría que se vea. Al terminar, mandanos tu diseño por WhatsApp y lo convertimos en una web profesional.</p></div>
+        <WebConfigurator />
+      </div></section>
+
       <section className="section shell portfolio" id="trabajos">
-        <div className="section-heading portfolio-heading"><div><span className="section-number">03 — NUESTROS TRABAJOS</span><h2>Proyectos que hablan<br /><em>por nosotros.</em></h2></div><p>Cada negocio es distinto. Por eso creamos sitios únicos, pensados para sus clientes.</p></div>
+        <div className="section-heading portfolio-heading"><div><span className="section-number">04 — NUESTROS TRABAJOS</span><h2>Proyectos que hablan<br /><em>por nosotros.</em></h2></div><p>Cada negocio es distinto. Por eso creamos sitios únicos, pensados para sus clientes.</p></div>
         <div className="project-grid">{projects.map((project, index) => <a className="project" href={project.url} target="_blank" rel="noreferrer" key={project.name}><div className="project-preview real-preview"><img className="project-shot" src={project.image} alt={`Captura de ${project.name}`} loading="lazy" /><span className="project-num">{String(index + 1).padStart(2, "0")}</span><span className="project-logo">{project.logo ? <img src={project.logo} alt={`Logo de ${project.name}`} loading="lazy" /> : <strong>{project.name}</strong>}</span><span className="project-visit">Ver sitio ↗</span></div><h3>{project.name}<span>↗</span></h3><p>{project.type}</p></a>)}</div>
       </section>
 
